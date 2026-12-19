@@ -24,3 +24,6 @@ Dashboard de scouting em azul claro, estilo Sofascore, com 10 rankings (top 5 ex
 
 ## Fontes
 Transfermarkt, Sofascore, ogol. Dados de 18 e 19/12/2026.
+
+## Publicar no Vercel
+`index.html` na raiz é a página autônoma. Para regenerar a partir do canvas: `python3 build.py`.
